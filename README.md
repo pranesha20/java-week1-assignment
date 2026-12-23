@@ -1,230 +1,295 @@
-# Java Collections Challenge
+Java Development Internship – Week 1 Assignment
 
-**Organization:** WeIntern Pvt Ltd  
-**Internship:** Java Development Internship  
-**Week:** 1  
-**Task:** Task 3 – Java Collections Challenge
+Organization: WeIntern Pvt Ltd
+Internship Domain: Java Development
+Week: 1
+Programming Language: Java
+Assignment: Week 1 – Core Java and Object-Oriented Programming
 
-## 1. Project Overview
+---
 
-This project demonstrates the practical implementation of Java Collections Framework using three commonly used collection types:
+1. Project Overview
 
-- ArrayList
-- HashMap
-- Queue
+This repository contains the three assignments completed as part of the Week 1 Java Development Internship at WeIntern Pvt Ltd.
 
-The objective is to understand how Java collections store, manage, retrieve, update, and process data efficiently.
+The main objective of these assignments is to strengthen Java programming fundamentals and understand Object-Oriented Programming (OOP) concepts through practical implementation.
 
-## 2. Objectives
+The projects demonstrate the use of Java classes, objects, constructors, methods, collections, exception handling, input validation, and menu-driven console applications.
 
-- Understand the Java Collections Framework.
-- Learn how to use ArrayList for dynamic data storage.
-- Understand HashMap for key-value pair management.
-- Implement Queue for First In First Out (FIFO) processing.
-- Practice adding, removing, updating, searching, and displaying elements.
-- Improve Java programming and problem-solving skills.
+2. Objectives
 
-## 3. Technologies Used
+- Understand Java syntax, variables, data types, and control statements.
+- Practice classes, objects, constructors, and encapsulation.
+- Develop menu-driven console applications.
+- Implement Java Collections Framework.
+- Understand ArrayList, HashMap, and Queue.
+- Apply exception handling and input validation.
+- Improve coding practices and project organization.
+- Learn GitHub-based project submission.
 
-- **Programming Language:** Java
-- **IDE:** VS Code / IntelliJ IDEA / Eclipse
-- **JDK:** Java Development Kit
-- **Collections:** ArrayList, HashMap, Queue
-- **Version Control:** Git and GitHub
+3. Technologies Used
 
-## 4. Project Structure
+Technology| Purpose
+Java| Programming language
+JDK| Java compilation and execution
+VS Code / IntelliJ IDEA| Development environment
+Scanner| User input handling
+ArrayList| Dynamic data storage
+HashMap| Key-value data management
+Queue| FIFO processing
+Git| Version control
+GitHub| Project hosting and submission
 
-```text
-java_collections_challenge/
-|
-|-- src/
-|   |-- ArrayListChallenge.java
-|   |-- HashMapChallenge.java
-|   |-- QueueChallenge.java
-|
-|-- README.md
-```
+4. Repository Structure
 
-## 5. Features Implemented
+java-week1-assignment/
+│
+├── library_management_system/
+│   ├── src/
+│   │   ├── Book.java
+│   │   ├── Library.java
+│   │   └── Main.java
+│   └── README.md
+│
+├── banking_application/
+│   ├── src/
+│   │   ├── BankAccount.java
+│   │   ├── BankingApp.java
+│   │   └── Main.java
+│   └── README.md
+│
+├── java_collections_challenge/
+│   ├── src/
+│   │   ├── ArrayListChallenge.java
+│   │   ├── HashMapChallenge.java
+│   │   └── QueueChallenge.java
+│   └── README.md
+│
+├── screenshots/
+│
+└── README.md
 
-### A. ArrayList Challenge – Book Management
+5. Assignments Completed
 
-Uses ArrayList to manage a dynamic list of books.
+Task 1: Library Management System
+
+Objective: Develop a console-based Library Management System to manage books and basic library operations.
 
 Features:
+
 - Add new books.
-- Remove existing books.
+- View all available books.
+- Search books by ID or title.
+- Issue books.
+- Return books.
+- Remove books.
+
+Java Concepts Used:
+
+- Classes and Objects.
+- Constructors.
+- Encapsulation.
+- Methods.
+- Collections.
+- Conditional statements and loops.
+
+Task 2: Banking Application
+
+Objective: Develop a console-based banking application to simulate basic banking operations.
+
+Features:
+
+- Deposit money.
+- Withdraw money.
+- Check account balance.
+- Exit the application.
+- Validate deposit and withdrawal amounts.
+- Handle invalid input using exception handling.
+- Prevent overdraft transactions.
+
+Java Concepts Used:
+
+- Classes and Objects.
+- Constructors.
+- Encapsulation.
+- Methods.
+- Scanner.
+- Exception Handling.
+- Try-Catch blocks.
+- Switch statements and loops.
+
+Task 3: Java Collections Challenge
+
+Objective: Understand and implement commonly used Java Collections through practical examples.
+
+A. ArrayList – Book Management
+
+- Add books.
+- Remove books.
 - Update book names.
 - Search for books.
 - Display all books.
 
-### B. HashMap Challenge – Student Management
+B. HashMap – Student Management
 
-Uses HashMap to store student IDs and names as key-value pairs.
-
-Features:
 - Add student records.
-- Retrieve student details using student ID.
+- Retrieve student details.
 - Update student names.
-- Check whether a student ID exists.
+- Check student IDs.
 - Display all student records.
 
-### C. Queue Challenge – Customer Service Management
+C. Queue – Customer Service Management
 
-Uses Queue to simulate a customer service system following FIFO (First In First Out).
-
-Features:
 - Add customers to the queue.
 - Serve customers.
 - View the next customer.
-- Display all waiting customers.
+- Display waiting customers.
+- Implement FIFO (First In First Out) processing.
 
-## 6. How to Run the Project
+Java Concepts Used:
 
-### Step 1: Install Java
+- ArrayList.
+- HashMap.
+- Queue.
+- LinkedList.
+- Iteration.
+- CRUD operations.
+- Collection methods.
 
-Install the Java Development Kit (JDK) on your computer.
+6. How to Run the Projects
 
-Check the Java installation:
+Prerequisites
 
-```bash
+- Install Java JDK.
+- Install a Java-compatible IDE or use a terminal.
+- Configure the Java environment properly.
+
+Check Java installation:
+
 java -version
 javac -version
-```
 
-### Step 2: Open the Project
+Task 1: Library Management System
 
-Open the `src` folder in VS Code, IntelliJ IDEA, Eclipse, or a terminal.
+Navigate to the source folder:
 
-### Step 3: Compile the Programs
+cd library_management_system/src
 
-Compile the Java files using:
+Compile:
 
-```bash
-javac ArrayListChallenge.java
-javac HashMapChallenge.java
-javac QueueChallenge.java
-```
+javac *.java
 
-### Step 4: Execute the Programs
+Run:
+
+java Main
+
+Task 2: Banking Application
+
+Navigate to the source folder:
+
+cd banking_application/src
+
+Compile:
+
+javac *.java
+
+Run:
+
+java Main
+
+Task 3: Java Collections Challenge
+
+Navigate to the source folder:
+
+cd java_collections_challenge/src
+
+Compile:
+
+javac *.java
 
 Run the ArrayList program:
 
-```bash
 java ArrayListChallenge
-```
 
 Run the HashMap program:
 
-```bash
 java HashMapChallenge
-```
 
 Run the Queue program:
 
-```bash
 java QueueChallenge
-```
 
-## 7. Sample Output
+Note: Run each project separately from its respective source folder. The two projects containing a "Main" class should not be compiled together in the same output directory.
 
-### ArrayList Challenge
+7. Sample Outputs
 
-```text
-===== BOOK MANAGEMENT =====
-1. Add Book
-2. Remove Book
-3. Update Book
-4. Search Book
-5. Display Books
-6. Exit
+The projects provide console-based output for their respective operations.
 
-Enter your choice: 1
-Enter book name: Java Basics
-Book added successfully!
+Examples include:
 
-Enter your choice: 5
-Available Books:
-Java Basics
-```
+- Successful book addition and book searching.
+- Successful deposit and withdrawal.
+- Updated bank account balance.
+- Student record insertion and retrieval.
+- Customer queue insertion and processing.
 
-### HashMap Challenge
+Screenshots of actual program execution are included in the "screenshots" folder.
 
-```text
-===== STUDENT MANAGEMENT =====
-1. Add Student
-2. Retrieve Student
-3. Update Student
-4. Check Student ID
-5. Display All Students
-6. Exit
+8. Coding Standards Followed
 
-Enter your choice: 1
-Enter Student ID: 101
-Enter Student Name: Anil
-Student added successfully!
+- Used meaningful variable and method names.
+- Followed Java naming conventions.
+- Applied encapsulation using private variables.
+- Used constructors for object initialization.
+- Maintained separate classes for different responsibilities.
+- Used proper indentation and formatting.
+- Implemented input validation.
+- Handled exceptions where required.
+- Avoided unnecessary code duplication.
 
-Enter your choice: 5
-Student Records:
-ID: 101 | Name: Anil
-```
+9. Learning Outcomes
 
-### Queue Challenge
+After completing these assignments, I gained practical experience in:
 
-```text
-===== CUSTOMER SERVICE QUEUE =====
-1. Add Customer
-2. Serve Customer
-3. View Next Customer
-4. Display Queue
-5. Exit
+- Java fundamentals and program structure.
+- Object-Oriented Programming.
+- Classes, objects, and constructors.
+- Encapsulation and methods.
+- Menu-driven console applications.
+- Java Collections Framework.
+- ArrayList, HashMap, and Queue.
+- Exception handling and input validation.
+- Organizing Java projects professionally.
+- Using GitHub for project submission.
 
-Enter your choice: 1
-Enter Customer Name: Customer1
-Customer added to queue!
+10. Screenshots
 
-Enter your choice: 3
-Next Customer: Customer1
+The "screenshots" folder contains execution screenshots demonstrating the functionality of the completed assignments.
 
-Enter your choice: 2
-Serving Customer: Customer1
-```
+These screenshots include:
 
-## 8. Java Collections Concepts Used
+- Library Management System operations.
+- Banking Application operations.
+- Java Collections Challenge operations.
 
-| Collection | Purpose |
-|---|---|
-| ArrayList | Stores a dynamic list of books |
-| HashMap | Stores student IDs and names |
-| Queue | Processes customers in FIFO order |
+11. Conclusion
 
-### Important Methods
+Completing these three assignments helped strengthen my understanding of Java programming and Object-Oriented Programming concepts.
 
-- `add()` – Adds an element.
-- `remove()` – Removes an element.
-- `set()` – Updates an ArrayList element.
-- `contains()` – Searches for an element.
-- `put()` – Inserts or updates a HashMap entry.
-- `get()` – Retrieves a value.
-- `containsKey()` – Checks whether a key exists.
-- `poll()` – Removes and returns the front queue element.
-- `peek()` – Returns the front element without removing it.
+Through practical implementation, I gained experience in developing console-based applications, managing data using Java collections, handling exceptions, validating user inputs, and organizing code into separate classes.
 
-## 9. Learning Outcomes
+These projects provided a strong foundation for further learning and development in Java programming.
 
-Through this assignment, I learned:
+---
 
-- How to implement ArrayList, HashMap, and Queue in Java.
-- How to perform CRUD operations using collections.
-- How to retrieve and update stored information.
-- How FIFO processing works in real-world applications.
-- How to create menu-driven console applications.
-- How to organize Java programs into separate files.
+12. Internship Information
 
-## 10. Conclusion
+Organization: WeIntern Pvt Ltd
+Internship: Java Development Internship
+Assignment: Week 1
+Tasks Completed: 3
 
-This project helped strengthen my understanding of the Java Collections Framework through practical implementation.
+Author: Pranesha
+GitHub Repository: https://github.com/pranesha20/java-week1-assignment/tree/main
 
-By developing Book Management, Student Management, and Customer Service applications, I gained hands-on experience with ArrayList, HashMap, and Queue.
-
-**Submitted as part of the Week 1 Java Development Internship assignment at WeIntern Pvt Ltd.**
+Thank you to WeIntern Pvt Ltd for providing this learning opportunity.
